@@ -1,11 +1,7 @@
-import './App.css'
+import ResidualSignal from './gallery/residual-signal'
 
 function App() {
-  return (
-    <div className="App">
-      <h1>Agent Culture</h1>
-    </div>
-  )
+  return <ResidualSignal />
 }
 
 export default App
